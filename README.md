@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello 👋
 # Digital Literacy and AI
 
 A concise guide to navigating, evaluating, and collaborating with artificial intelligence responsibly.
