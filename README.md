@@ -1,4 +1,8 @@
 ## Hello 👋
+# My Digital Literacy & AI Portfolio
+## About me
+My name is Soon Lyfey and I'm majoring in Software Engineer
+## What I learned
 # Digital Literacy and AI
 
 A concise guide to navigating, evaluating, and collaborating with artificial intelligence responsibly.
@@ -8,22 +12,30 @@ A concise guide to navigating, evaluating, and collaborating with artificial int
 Digital literacy in the AI era extends beyond knowing how to operate everyday software. It encompasses the foundational skills, critical thinking, and ethical awareness needed to use AI tools effectively and safely.
 
 ## Core Principles
+### 1. Information Literacy Essentials
+Finding, filtering, and evaluating source credibility.
 
-### 1. Foundational Understanding
-Grasp the core concepts of how AI works, what it excels at, and where its limitations lie. Understanding the basics helps you choose the right tool for the task and set realistic expectations.
+### 2. Research, Citation & Digital Ethics
+Academic integrity, comparing studies, and managing citations.
 
-### 2. Effective Prompting & Collaboration
-Communicate clearly by structuring prompts with relevant context and intent. Treat AI as a collaborative partner that supports human creativity and problem-solving—not as a replacement for independent thinking.
+### 3. How AI Works: Understanding LLMs
+Pattern-based text prediction, hallucinations, and human verification.
 
-### 3. Critical Evaluation of Outputs
-AI systems can generate hallucinations, inaccuracies, or misleading claims. Always fact-check key details, verify original sources, and question the reliability of an output before acting on it or sharing it.
+### 4. Prompt Engineering
+Structuring clear instructions, iterating on outputs, and knowing AI's limits.
 
-### 4. Data Privacy & Safety
-Know how AI tools handle personal, sensitive, or confidential information. Avoid entering private data into public tools that may retain inputs for training, and review privacy settings regularly.
+### 5. AI Ethics & Governance (+ Midterm)
+Algorithmic bias, privacy, oversight, and a cumulative exam.
 
-### 5. Ethical Awareness & Bias
-Recognize that systems trained on human data can reflect and amplify existing biases. Be transparent about when AI assists in your work, and keep human judgment at the center of important decisions.
+## Progress Checklist
 
+- [x] **1.** Information Literacy Essentials
+- [x] **2.** Research, Citation & Digital Ethics
+- [x] **3.** How AI Works: Understanding LLMs
+- [x] **4.** Prompt Engineering
+- [x] **5.** AI Ethics & Governance
+## Tools I used
+- Gemini: For lab purposes
 <!--
 **Lyfey123/Lyfey123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
