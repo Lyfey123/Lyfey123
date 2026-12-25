@@ -24,13 +24,6 @@ Know how AI tools handle personal, sensitive, or confidential information. Avoid
 ### 5. Ethical Awareness & Bias
 Recognize that systems trained on human data can reflect and amplify existing biases. Be transparent about when AI assists in your work, and keep human judgment at the center of important decisions.
 
-## Quick Reference Checklist
-
-- [ ] Is AI the right tool for this specific task?
-- [ ] Did I provide clear context without exposing sensitive or private data?
-- [ ] Have I verified the facts, links, and claims in the output?
-- [ ] Have I checked for potential bias or missing perspectives?
-- [ ] Am I being transparent about how AI contributed to the final result?
 <!--
 **Lyfey123/Lyfey123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
